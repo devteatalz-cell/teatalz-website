@@ -196,10 +196,10 @@ function postPage(p, prev, next) {
   <meta name="twitter:title" content="${esc(p.title)}" />
   <meta name="twitter:description" content="${esc(desc)}" />
   <meta name="twitter:image" content="${hero}" />
-  <meta name="theme-color" content="#150a12" />
+  <meta name="theme-color" content="#fff4ea" />
   <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,300..800&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,300..800&display=swap"></noscript>
+  <link rel="stylesheet" href="/site.css" />
   <style>${POST_CSS}
     .nearby{ display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-top:28px; padding-top:20px; border-top:1px solid var(--border); font-size:.9rem; }
     .nearby a{ color:var(--ink-2); max-width:46%; } .nearby a:hover{ color:#fff; }
@@ -227,7 +227,7 @@ function postPage(p, prev, next) {
       <button onclick="copyLink(this)">Copy link</button></div>
     <div id="ig-hint" class="ig-hint"></div>
     ${near ? `<nav class="nearby">${near}</nav>` : ''}
-    <p style="margin-top:34px"><a class="btn" href="/#waitlist">Join the Teatalz waitlist →</a></p>
+    <p style="margin-top:34px"><a class="btn" href="/#ru">Meet Ask Ru</a></p>
   </main>
   <script src="/partials.js"></script>
   <script>

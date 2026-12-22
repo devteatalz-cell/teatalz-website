@@ -1,240 +1,72 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Teatalz House Of Rume — we build AI products that refuse the easy thing</title>
-  <meta name="description" content="Teatalz- House Of Rume Private Limited builds AI products in India. Ask Ru, our first, answers one question from your birth chart, your own tarot cards, or an Oracle card — without a clock running." />
-  <meta property="og:title" content="Teatalz House Of Rume — AI products that refuse the easy thing" />
-  <meta property="og:description" content="One principle across both: no meter running, nothing sold out of fear, and nothing claimed that the software cannot know. Ask Ru reaches Google Play first." />
-  <meta property="og:type" content="website" />
-  <meta name="theme-color" content="#150a12" />
-  <link rel="canonical" href="https://teatalz.com/" />
-  <meta property="og:url" content="https://teatalz.com/" />
-  <meta property="og:site_name" content="Teatalz" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Teatalz House Of Rume — AI products that refuse the easy thing" />
-  <meta name="twitter:description" content="One principle across both: no meter running, nothing sold out of fear, and nothing claimed that the software cannot know." />
-  <!-- Without og:image every share of teatalz.com previewed as a bare grey box —
-       WhatsApp, X, LinkedIn and Slack all crop this 1200x630. Absolute URL: the
-       scrapers do not resolve relative paths. -->
-  <meta property="og:image" content="https://teatalz.com/assets/og-image.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Teatalz — Belong in Adda. Talk to Ru when you need to." />
-  <meta name="twitter:image" content="https://teatalz.com/assets/og-image.png" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://teatalz.com/#org","name":"Teatalz","legalName":"Teatalz- House Of Rume Private Limited","identifier":{"@type":"PropertyValue","propertyID":"CIN","value":"U63120TS2025PTC206945"},"founder":{"@type":"Person","@id":"https://teatalz.com/#person","name":"Vikram Bhargava","url":"https://teatalz.com/founder.html","sameAs":["https://codeupvik.com"]},"alternateName":"Teatalz","brand":{"@type":"Brand","@id":"https://askru.in/#askru-brand","name":"Ask Ru","url":"https://askru.in/","sameAs":["https://www.instagram.com/askruai/","https://www.facebook.com/profile.php?id=61595831228428"]},"url":"https://teatalz.com","logo":"https://teatalz.com/assets/teatalz-logo-512.png","email":"help@teatalz.com","description":"Teatalz- House Of Rume Private Limited builds AI products in India: Ask Ru (readings at a fixed price, no meter, no remedies), and Teatalz, a kindness-first social network returning in 2027.","foundingDate":"2025","address":{"@type":"PostalAddress","addressLocality":"Hyderabad","addressRegion":"Telangana","addressCountry":"IN"},"@id":"https://teatalz.com/#org","subOrganization":{"@type":"Organization","@id":"https://codeupvik.com/#org","name":"CodeUpVik","url":"https://codeupvik.com/"}}</script>
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-    {"@type":"Question","name":"Is Teatalz free to use?","acceptedAnswer":{"@type":"Answer","text":"Yes — Teatalz is free to start. On the free plan you can chat with Ru, use Sukoon (gentle emotional support, always free), and join Adda. Sukoon draws on the same usage as the rest of Ru, and when a conversation gets heavy we add a little more room rather than cut it short. Paid plans (College, Lite, Pro) unlock more usage and extra modes. Voice arrives at launch and will be sold separately as a pack in Ru Haat, on any plan including free."}},
-    {"@type":"Question","name":"Is Teatalz a therapy app?","acceptedAnswer":{"@type":"Answer","text":"No. Ru is an emotional-support companion, not a therapist or crisis service. When a conversation signals real risk, Teatalz surfaces verified helplines. For clinical needs, please reach a qualified professional."}},
-    {"@type":"Question","name":"What happens to my chats?","acceptedAnswer":{"@type":"Answer","text":"Your conversations are encrypted in transit and at rest and cannot be reached by other users. Posts and chats stop being visible after seven days unless you save them. You can export or permanently delete everything by emailing legal@teatalz.com."}},
-    {"@type":"Question","name":"Is my data private?","acceptedAnswer":{"@type":"Answer","text":"Yes. Data is encrypted in transit and at rest, locked down so no other user can reach your conversations, never sold, and built to be DPDP-compliant."}},
-    {"@type":"Question","name":"Why do posts disappear?","acceptedAnswer":{"@type":"Answer","text":"On Adda, posts vanish after 7 days so people can speak freely without a permanent record — kindness and impermanence by design."}},
-    {"@type":"Question","name":"Why is Adda different?","acceptedAnswer":{"@type":"Answer","text":"Adda is engineered for warmth instead of outrage — anonymous-capable, gentle, ephemeral, and ad-free. Built for support and belonging, not comparison and conflict."}}
-  ]}
-  </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="stylesheet" href="mockup.css" />
-  <style>
-    .wl-row{ display:grid; grid-template-columns:1fr 1fr; gap:12px; align-items:start; }
-    .wl-ac{ position:relative; min-width:0; }
-    .wl-ac > input{ width:100%; }
-    @media(max-width:560px){ .wl-row{ grid-template-columns:1fr; } }
-    .wl-ac-list{ position:absolute; top:calc(100% + 4px); left:0; right:0; z-index:30; display:none;
-      background:#1e1119; border:1px solid var(--border); border-radius:12px; overflow:hidden; box-shadow:0 18px 44px rgba(0,0,0,.55); }
-    .wl-ac-list.open{ display:block; }
-    .wl-ac-item{ padding:10px 14px; font-size:.92rem; color:var(--ink-2); cursor:pointer; }
-    .wl-ac-item:hover, .wl-ac-item.active{ background:rgba(124,92,255,.2); color:#fff; }
-    .wl-phone-row{ display:flex; gap:8px; }
-    .wl-phone-row #wl-isd{ flex:0 0 auto; width:108px; padding:13px 6px; border-radius:13px; border:1px solid var(--border);
-      background:rgba(255,255,255,.05); color:var(--ink); font:inherit; font-size:.92rem; }
-    .wl-phone-row #wl-mobile{ flex:1; min-width:0; }
-    .socials{ display:flex; gap:18px; justify-content:center; align-items:center; margin:0 0 16px; }
-    .socials a{ color:var(--ink-2); display:inline-flex; transition:color .2s, transform .2s; }
-    .socials a:hover{ color:#fff; transform:translateY(-2px); }
-    .faq-list{ max-width:760px; margin:26px auto 0; display:flex; flex-direction:column; gap:12px; }
-    .faq-item{ border:1px solid var(--border); border-radius:16px; background:var(--glass); padding:2px 20px; }
-    .faq-item summary{ cursor:pointer; list-style:none; padding:16px 0; font-family:'Space Grotesk',sans-serif; font-size:1.05rem; font-weight:600; display:flex; justify-content:space-between; align-items:center; }
-    .faq-item summary::-webkit-details-marker{ display:none; }
-    .faq-item summary::after{ content:"+"; color:var(--ink-3); font-size:1.4rem; font-weight:400; transition:transform .2s; }
-    .faq-item[open] summary::after{ transform:rotate(45deg); }
-    .faq-item p{ margin:0 0 16px; color:var(--ink-2); line-height:1.65; }
-    .plans-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:30px; }
-    @media(max-width:900px){ .plans-grid{ grid-template-columns:repeat(2,1fr); } }
-    @media(max-width:520px){ .plans-grid{ grid-template-columns:1fr; } }
-    .plan{ background:var(--glass); border:1px solid var(--border); border-radius:20px; padding:28px 22px; position:relative; }
-    .plan.pop{ border-color:var(--border-glow); box-shadow:0 16px 44px rgba(199,78,134,.22); }
-    .plan .tag{ position:absolute; top:-11px; left:50%; transform:translateX(-50%); white-space:nowrap; font-size:.68rem; font-weight:600; letter-spacing:.05em; text-transform:uppercase; padding:4px 12px; border-radius:999px; background:var(--grad-cta); color:#fff; }
-    .plan h3{ font-family:'Space Grotesk',sans-serif; font-size:1.32rem; }
-    .plan .price{ font-family:'Space Grotesk',sans-serif; font-size:2.1rem; font-weight:700; margin:8px 0 0; }
-    .plan .price span{ font-size:.9rem; font-weight:400; color:var(--ink-3); }
-    .plan .pd{ font-size:.85rem; color:var(--ink-3); margin:2px 0 16px; }
-    .plan ul{ list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:10px; }
-    .plan li{ font-size:.9rem; color:var(--ink-2); padding-left:22px; position:relative; line-height:1.4; }
-    .plan li::before{ content:"✓"; position:absolute; left:0; color:#8fe3b0; font-weight:700; }
-    .blog-mini{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:30px; }
-    @media(max-width:820px){ .blog-mini{ grid-template-columns:1fr; } }
-    .blog-mini a{ display:flex; flex-direction:column; border:1px solid var(--border); border-radius:16px; overflow:hidden; background:var(--glass); color:inherit; text-decoration:none; transition:transform .2s,border-color .2s; }
-    .blog-mini a:hover{ transform:translateY(-4px); border-color:var(--border-glow); }
-    .blog-mini .mc{ aspect-ratio:4/5; background:linear-gradient(130deg,#7c5cff,#ff6fb5); display:flex; align-items:center; justify-content:center; overflow:hidden; }
-    .blog-mini .mc img{ width:100%; height:100%; object-fit:contain; }
-    .blog-mini .mb{ padding:15px 17px 19px; }
-    .blog-mini h4{ font-family:'Space Grotesk',sans-serif; font-size:1.04rem; line-height:1.35; margin-bottom:6px; }
-    .blog-mini p{ font-size:.86rem; color:var(--ink-2); line-height:1.5; margin:0; }
-  </style>
-</head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Teatalz House Of Rume: AI products that refuse to do the easy thing</title>
+<meta name="description" content="Teatalz- House Of Rume Private Limited builds AI products in India. Ask Ru, our first, answers one question from your birth chart, your own tarot cards, or an Oracle card, without a clock running.">
+<link rel="canonical" href="https://teatalz.com/">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
+<meta name="theme-color" content="#150a12">
+<meta property="og:type" content="website"><meta property="og:url" content="https://teatalz.com/"><meta property="og:site_name" content="Teatalz">
+<meta property="og:title" content="Teatalz House Of Rume: AI products that refuse to do the easy thing"><meta property="og:description" content="Software for the questions people would rather not ask a stranger. Our first product is Ask Ru.">
+<meta property="og:image" content="https://teatalz.com/assets/og-home.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="We build AI products that refuse to do the easy thing. A cup of tea at night, with a question in it.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Teatalz House Of Rume: AI products that refuse to do the easy thing"><meta name="twitter:description" content="Software for the questions people would rather not ask a stranger. Our first product is Ask Ru."><meta name="twitter:image" content="https://teatalz.com/assets/og-home.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://teatalz.com/#org","name":"Teatalz","legalName":"Teatalz- House Of Rume Private Limited","identifier":{"@type":"PropertyValue","propertyID":"CIN","value":"U63120TS2025PTC206945"},"founder":{"@type":"Person","@id":"https://teatalz.com/#person","name":"Vikram Bhargava","url":"https://teatalz.com/founder.html","sameAs":["https://codeupvik.com"]},"alternateName":"Teatalz","brand":{"@type":"Brand","@id":"https://askru.in/#askru-brand","name":"Ask Ru","url":"https://askru.in/","sameAs":["https://www.instagram.com/askruai/","https://www.facebook.com/profile.php?id=61595831228428"]},"url":"https://teatalz.com","logo":"https://teatalz.com/assets/teatalz-logo-512.png","email":"founder@teatalz.com","description":"Teatalz- House Of Rume Private Limited builds AI products in India. The first is Ask Ru: readings at a fixed price, no meter, no remedies to buy.","foundingDate":"2025","address":{"@type":"PostalAddress","addressLocality":"Hyderabad","addressRegion":"Telangana","addressCountry":"IN"},"subOrganization":{"@type":"Organization","@id":"https://codeupvik.com/#org","name":"CodeUpVik","url":"https://codeupvik.com/"}}</script>
+<link rel="preload" as="image" href="assets/home/cup.webp" fetchpriority="high"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,300..800&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,300..800&display=swap"></noscript><link rel="stylesheet" href="assets/home/home.css"></head>
 <body>
-  <div class="aurora" aria-hidden="true">
-    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="blob b4"></span>
-  </div>
-  <div class="grain" aria-hidden="true"></div>
+<a class="skip" href="#m" data-h="Seedha content par jaiye">Skip to content</a>
+<header><a class="brand" href="#top"><img src="assets/home/teatalz-logo.webp" alt="" width="46" height="39">Teatalz</a>
+<nav aria-label="Main" id="nv"><a href="#ru">Ask Ru</a><a href="#rules" data-h="Hamare niyam">Our rules</a><a href="#founder">Founder</a><a href="#contact">Contact</a></nav>
+<div class="lang" role="group" aria-label="Language"><button aria-pressed="true" data-l="e">English</button><button aria-pressed="false" data-l="h">Hinglish</button></div>
+<button class="mb" type="button" aria-expanded="false" aria-controls="nv">Menu</button><time id="ck">1:07 AM</time></header>
+<main id="m">
+<section id="top"><div class="still" aria-hidden="true"></div><canvas id="cup" aria-hidden="true"></canvas>
+<p id="ask" aria-hidden="true"></p>
+<div class="ht"><h1 data-h="Hum aise AI products banate hain jo aasaan raasta &lt;b&gt;nahi&lt;/b&gt; chunte.">We build AI products that <b>refuse</b> to do the easy thing.</h1>
+<p class="lead" data-h="Un sawaalon ke liye, jo log kisi anjaan se poochhna nahi chahte. Yahan na jaldi hai, na dar, na bechne ki koshish.">Software for the questions people would rather not ask a stranger. Nobody is rushed, frightened or sold to on their worst day.</p>
+<p class="go"><a class="btn" href="#ru" data-h="Ask Ru se miliye">Meet Ask Ru</a><a class="lk" href="#rules" data-h="Hum kya nahi karte">What we refuse</a></p></div>
+<p class="hint" data-h="Raat ke 1:07 baje hain. Asli sawaal isi waqt aate hain.">It is 1:07 in the morning. This is when the real questions come.</p></section>
 
-  <nav class="nav" id="nav">
-    <div class="nav-inner">
-      <a class="brand" href="/"><img src="assets/teatalz-logo.webp" alt="Teatalz logo" />Teatalz</a>
-      <button class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span></button>
-      <div class="links" id="nav-links">
-        <a href="#top">Home</a>
-        <a class="btn sm" href="https://askru.in/">Ask Ru</a>
+<section id="meter"><div class="in two"><div class="mt" aria-live="off"><output id="rs">₹0.00</output><p id="rl" data-h="Is page par ab tak, ₹20 minute ke hisaab se">On this page so far, at ₹20 a minute</p></div>
+<div><h2 data-h="Agar ye page minute ke hisaab se paise leta">If this page charged by the minute</h2>
+<p data-h="Is kaam mein paisa aksar waqt se juda hota hai. Isliye pareshaan insaan apna sawaal chhota kar deta hai, aur asli baat kahe bina chala jaata hai.">In this category money is tied to time. So a worried person shortens the question, skips the follow-up, and leaves before saying the real thing.</p>
+<button class="btn" id="off" data-h="Meter band kijiye">Switch the meter off</button>
+<p id="mo" hidden data-h="Hum jawab ka daam lete hain, minute ka nahi. Kuch apne aap renew nahi hota.">We price the answer, not the minutes. Nothing renews on its own.</p></div></div></section>
 
+<section id="ru"><i id="products"></i><i id="waitlist"></i><div class="in two"><div class="rp"><img src="assets/home/ru-lantern.webp" alt="Ru, in a purple shawl, resting her chin on her hand beside a lit lantern" width="508" height="620"></div>
+<div><h2>Ask Ru</h2><p data-h="Hamara pehla product. Apne shabdon mein poochhiye aur saaf jawab paiye: apni kundli se, apne chune hue tarot card se, ya ek Oracle card se.">Our first product. Ask in your own words and get a clear answer, from your birth chart, from tarot cards you pick yourself, or from a single Oracle card.</p>
+<p data-h="Ru ek AI hai, aur ye baat wo khud batati hai. Na guru ka naam, na jhoothi kahani.">Ru is openly an AI, and she will tell you so herself. No guru name, no invented past.</p>
+<h3 data-h="Ek card chuniye. Ru sirf shuffle karti hai.">Pick a card. Ru only shuffles.</h3><div id="fan" role="group" aria-label="Five cards, face down"></div><div id="got" aria-live="polite"></div>
+<a class="btn" href="https://askru.in/" data-h="askru.in par apna sawaal poochhiye">Ask your own question at askru.in</a><p class="soon" data-h="Ask Ru ki app February 2027 mein aa rahi hai.">The Ask Ru app opens in February 2027.</p></div></div></section>
 
-        <a href="#safety">Safety</a>
-        <a href="about.html">About</a>
-        <a href="founder.html">Founder</a>
-        <a href="investor.html" rel="nofollow">🔒 Data room</a>
-      </div>
-    </div>
-  </nav>
+<section id="dawn"><i class="sun" aria-hidden="true"></i><p data-h="Subah tak, kisi ko poochhne ka afsos nahi hona chahiye.">By morning, nobody should feel worse for having asked.</p></section>
 
-  <header id="top" class="hero">
-    <div class="wrap">
-      <p class="eyebrow reveal">Teatalz- House Of Rume Private Limited</p>
-      <h1 class="reveal">We build AI products that refuse to do the easy thing.</h1>
-      <p class="lede reveal">Software for the questions people would rather not ask a stranger — built so that nobody is rushed, frightened or sold to on their worst day. India-first, in English and Hinglish.</p>
-      <div class="hero-cta reveal">
-        <a class="btn" href="#products">See what we build</a>
-        <a class="btn ghost" href="investor.html" rel="nofollow">🔒 Data room</a>
-      </div>
-      <p class="note reveal" style="margin-top:18px;opacity:.75">Pre-launch. Ask Ru reaches Google Play first.</p>
-    </div>
-  </header>
+<section id="rules"><i id="safety"></i><div class="in"><h2 data-h="Aasaan raasta, aur hum kya karte hain">The easy thing, and what we do instead</h2><ol id="rl6"></ol></div></section>
 
-  <section id="products">
-    <div class="wrap">
-      <div class="head reveal">
-        <p class="eyebrow">What we build</p>
-        <h2>Ask Ru</h2>
-        <p>Our first product, and the one everything else waits behind.</p>
-      </div>
-
-      <div class="grid g2">
-        <div class="glass reveal">
-          <div class="ic">🔮</div>
-          <h3 style="margin-bottom:2px">Ask one question</h3>
-          <p class="eyebrow" style="margin:0 0 10px">Launching · Android · India</p>
-          <p>Ask in your own words and get a clear answer from Ru — from your birth chart, from tarot cards you pick yourself, or from a single card of an original Oracle deck. In English or Hinglish.</p>
-          <p style="margin-top:14px">Ru is openly an AI. She has no guru name and no invented backstory, and she will tell you so herself.</p>
-        </div>
-
-        <div class="glass reveal">
-          <div class="ic">🫙</div>
-          <h3 style="margin-bottom:2px">And then keep asking</h3>
-          <p class="eyebrow" style="margin:0 0 10px">The part that is different</p>
-          <p>Everywhere else in this category, money is tied to time — so a worried person shortens the question, skips the follow-up, and leaves before saying the real thing.</p>
-          <p style="margin-top:14px">Ask Ru does not work that way. There is no clock, and nothing is waiting to be sold to you at the end.</p>
-        </div>
-      </div>
-
-      <!-- 🔴 THE NAME AND THE ADDRESS IN ONE SENTENCE — 5 Nov 2026.
-           Google's AI Overview described askru.in as the web platform for "Aura AI", which
-           is a different product (AstroAura). It did that because there was nothing of ours
-           to read: a web search for askru.in returns NOTHING, and this page — which Google
-           does crawl — said "Ask Ru" nine times without once linking to where Ask Ru is.
-           A redirect at /askru/ is not the same signal as the name beside the address. -->
-      <p class="note reveal" style="margin-top:24px;text-align:center">
-        Ask Ru lives at <a href="https://askru.in/">askru.in</a> — you can take a reading there now,
-        before the app opens.
-      </p>
-    </div>
-  </section>
-
-  <section id="safety">
-    <div class="wrap">
-      <div class="head reveal">
-        <p class="eyebrow">Safety</p>
-        <h2>How we look after the people who use what we build</h2>
-        <p>These are not features of one product. They are the rules every product of ours has to pass before it ships.</p>
-      </div>
-
-      <div class="grid g3">
-        <div class="glass reveal">
-          <div class="ic">🤝</div>
-          <h3>Nobody is left alone</h3>
-          <p>Every message a person sends is checked for signs that they may be in distress, and verified helpline information is shown when it is needed. If that check cannot run, the product does not answer at all — it fails towards care, never past it.</p>
-        </div>
-        <div class="glass reveal">
-          <div class="ic">🪪</div>
-          <h3>We never pretend</h3>
-          <p>Our AI says that it is an AI. No guru name, no invented human behind it, no suggestion that a real person is reading. We would rather be trusted than believed.</p>
-        </div>
-        <div class="glass reveal">
-          <div class="ic">🔇</div>
-          <h3>No fear, no ads</h3>
-          <p>Nothing we build frightens a person into spending. There are no ads, so we never earn by holding attention, and nothing we say is shaped by what it would sell.</p>
-        </div>
-        <div class="glass reveal">
-          <div class="ic">🧭</div>
-          <h3>We never guess</h3>
-          <p>Where the software genuinely does not know something, it withholds instead of guessing. A confident answer that was invented is worse than no answer, especially for someone already worried.</p>
-        </div>
-        <div class="glass reveal">
-          <div class="ic">🗝️</div>
-          <h3>Your data stays yours</h3>
-          <p>You can see what we hold, export it, and delete your account from inside the product — no email, no waiting, no persuasion on the way out.</p>
-        </div>
-        <div class="glass reveal">
-          <div class="ic">👶</div>
-          <h3>Not built for children</h3>
-          <p>We set honest age ratings and we do not design anything to be compelling to a child. Our products are for adults with adult questions.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <footer class="footer">
-    <div class="wrap">
-      <div class="cols">
-        <div style="max-width:300px">
-          <a class="brand" href="/" style="font-size:1.15rem"><img src="assets/teatalz-logo.webp" alt="Teatalz logo" />Teatalz</a>
-          <p style="font-size:.9rem; color:var(--ink-2); margin-top:12px">A kinder social media platform — and a private space inside it that talks the way you do. Made in India.</p>
-          <p style="font-size:.82rem; margin-top:12px; color:var(--ink-3)">Teatalz- House Of Rume Private Limited</p>
-        </div>
-        <div><h4>Product</h4><a href="#top">Home</a><a href="#safety">Safety &amp; privacy</a></div>
-        <div><h4>Company</h4><a href="about.html">About</a><a href="founder.html">Founder</a><a href="contact.html">Contact</a></div>
-        <div><h4>Ask Ru</h4><a href="askru-privacy.html">Privacy Policy</a><a href="askru-terms.html">Terms of Use</a><a href="askru-refund.html">Refund & Cancellation</a></div>
-        <div><h4>Teatalz</h4><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="refund.html">Refund & Cancellation</a></div>
-      </div>
-      <div class="socials">
-        <a aria-label="Instagram" href="https://www.instagram.com/teatalz_house_of_rume/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a>
-        <a aria-label="LinkedIn" href="https://www.linkedin.com/in/teatalz-house-of-rume-82268b39b/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.9 1.8-1.85 3.7-1.85 3.95 0 4.45 2.6 4.45 6V21h-4v-4.9c0-1.17-.02-2.68-1.63-2.68-1.64 0-1.9 1.28-1.9 2.6V21H9z"/></svg></a>
-        <a aria-label="X" href="https://x.com/teatalz" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M18.9 2H22l-7.3 8.34L23.3 22h-6.6l-5.18-6.77L5.6 22H2.5l7.8-8.92L1.9 2h6.77l4.68 6.19zm-1.16 18h1.83L7.34 3.9H5.4z"/></svg></a>
-        <a aria-label="Facebook" href="https://www.facebook.com/profile.php?id=61584650184132" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5H17V3.6c-.3-.04-1.3-.13-2.46-.13-2.44 0-4.11 1.49-4.11 4.22V9.9H7.7V13h2.73v8z"/></svg></a>
-        <a aria-label="YouTube" href="https://www.youtube.com/channel/UCvwJaJeFaK909XM6QLLtclA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="23" height="23" fill="currentColor"><path d="M23 12s0-3.2-.4-4.7a2.5 2.5 0 00-1.75-1.77C19.35 5.1 12 5.1 12 5.1s-7.35 0-8.85.43A2.5 2.5 0 001.4 7.3C1 8.8 1 12 1 12s0 3.2.4 4.7a2.5 2.5 0 001.75 1.77c1.5.43 8.85.43 8.85.43s7.35 0 8.85-.43a2.5 2.5 0 001.75-1.77C23 15.2 23 12 23 12zM9.75 15.02V8.98L15.5 12z"/></svg></a>
-      </div>
-      <div class="bottom">
-        <span>© 2026 Teatalz- House Of Rume Private Limited. All rights reserved.</span>
-        <span style="color:var(--ink-3)">Built by <a href="https://codeupvik.com" target="_blank" rel="noopener" style="color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--border)">CodeUpVik</a></span>
-      </div>
-    </div>
-  </footer>
-
-  <script src="app.js"></script>
-</body>
-</html>
+<section id="founder"><div class="in two"><img src="assets/home/founder.jpg" alt="Vikram Bhargava" width="760" height="760" loading="lazy">
+<div><h2>Vikram Bhargava</h2><p class="role">Founder &amp; Managing Director</p>
+<p class="big" data-h="Vikram ne Teatalz- House Of Rume Private Limited shuru ki, aur wahi ise chalate hain. Ru ko unhone banaya, jo hamari har cheez ke beech mein hai. Product aur daam ke faisle wo khud lete hain.">Vikram founded Teatalz- House Of Rume Private Limited and leads it. He created Ru, the character at the centre of everything we build, and makes the product and pricing decisions himself.</p>
+</div></div>
+<div class="in fr"><h3 data-h="Product manager, jo banane ke kaam ke paas rehte hain">A product manager who stays close to the build</h3>
+<p data-h="Chaudah saal se zyada ka kaam: product banana, product ki planning, business badhana, customer ke saath seedha kaam, aur nayi company khadi karna.">Fourteen-plus years across product development, product strategy, business development, customer-facing operations and venture building.</p>
+<ol class="f3"><li><b class="y">2024</b><strong>CodeUpVik</strong><em data-h="Founder">Founder</em><p data-h="Technology ki services aur digital products ka business.">A technology-services and digital-products business.</p></li>
+<li><b class="y">2017 to 2023</b><strong>Trenchant Infosoft Pvt. Ltd.</strong><em data-h="Product Development Manager">Product Development Manager</em><p data-h="Kya banana hai ye tay karne se lekar planning, delivery, testing aur release ki taiyaari tak.">Requirements and feature definition through planning, delivery coordination, testing and release readiness.</p></li>
+<li><b class="y">2012 to 2015</b><strong>Saaransh Edusolutions Pvt. Ltd.</strong><em data-h="Business Development Manager">Business Development Manager</em><p data-h="Naye students laana, counselling aur admission.">Student acquisition, counselling and admissions.</p></li></ol>
+<div class="f2"><p data-h="Wo sirf plan nahi dekhte, banane mein bhi saath rehte hain: Python Programming (2015), tab se khud coding seekhna, aur AI wale tools se technical kaam seedha sambhalna. CMT Level III ki padhai ki hai, aur market analysis muft sikhate hain, kyunki mushkil cheez ko aasaan banana unhe sabse achha lagta hai.">He stays close to the build, not only to the plan: Python Programming (2015), independent study of coding since, and AI-assisted development tools used to work directly with technical delivery. He has CMT Level III studies behind him and teaches market analysis for free, because making complicated things usable is the part he enjoys.</p>
+<p data-h="&lt;strong>InvestInn&lt;/strong> aur &lt;strong>Boujee Realtors&lt;/strong> ke product concept bhi unhone banaye hain. InvestInn abhi concept par hai, Boujee Realtors ka kaam chal raha hai.">He has also developed product concepts for <strong>InvestInn</strong>, which remains concept-stage, and <strong>Boujee Realtors</strong>, which is ongoing.</p></div></div>
+<div class="in fr f2"><div><h3 data-h="CodeUpVik, jiske zariye wo banate hain">CodeUpVik, the practice he builds through</h3>
+<p data-h="CodeUpVik Vikram ka apna web, app aur AI studio hai, aur is company ka banane ka kaam wahin se aata hai. Wahan websites, mobile apps, AI automation, startup ki salah aur investor ke documents bante hain. Ise agency nahi, ek insaan chalata hai, aur isi wajah se Teatalz bhi jaan-boojh kar chhoti hai. Client ka kaam aur company ke apne products, dono wahi do haath banate hain.">CodeUpVik is Vikram’s own web, app and AI development studio, and it is where this company’s building capacity comes from. It takes on websites, mobile apps, AI automation, startup consulting and investor documentation, run by one person rather than an agency, which is the same reason Teatalz is small on purpose. The client work and the company’s own products are built by the same pair of hands.</p>
+<p><a class="lk" href="https://codeupvik.com" rel="me">codeupvik.com</a></p></div>
+<div><h3 data-h="Ye company kyun hai">Why this company exists</h3>
+<p data-h="Kuch sawaal log mann mein rakhte hain aur kabhi poochhte nahi: shaadi ke, naukri ke, maa-baap ki sehat ke, ya aise faisle ke jo ruk nahi sakta. India mein ye raat ke ek baje nikalte hain, aadhe English mein, aadhe Hindi mein.">There is a particular kind of question people carry and never ask, about a marriage, a job, a parent’s health, a decision that will not wait. In India they surface at one in the morning, half in English and half in Hindi.</p>
+<p data-h="Inka jawab dene wali lagbhag har cheez minute ke hisaab se paise leti hai. Isi ek baat se aage sab badalta hai: insaan jaldi karta hai, sawaal chhota kar deta hai, agla sawaal chhod deta hai, aur jo kehne aaya tha wo kahe bina chala jaata hai. Phir use theek karne ke naam par kuch becha jaata hai.">Almost everything built to answer them charges by the minute. That single choice shapes everything downstream: the person rushes, shortens the question, skips the follow-up, and leaves before saying the thing they came to say. Then something is sold to them to fix it.</p>
+<p data-h="Hum iska doosra roop bana rahe hain. Isse is kaam ki do sabse badi kamaai band ho jaati hai, aur humne phir bhi yahi chuna hai.">We are building the other version of that. It closes the two largest revenue lines in the category, and we have chosen it anyway.</p></div></div>
+<div class="in fr"><h3 data-h="Company kaise kaam karti hai">How the company works</h3>
+<ul class="f3"><li><strong data-h="Jaan-boojh kar chhoti.">Small on purpose.</strong><p data-h="Ek founder, aur saath mein AI, jo wo kaam karta hai jiske liye paanch saal pehle poori team lagti. Expert tab aate hain jab kaam ko zaroorat ho, pehle se nahi rakhe jaate.">One founder, with AI doing work that would have needed a team five years ago. Specialists are engaged as the work requires them rather than hired ahead of it.</p></li>
+<li><strong data-h="Andaaze par kuch nahi jaata.">Nothing ships on a guess.</strong><p data-h="Software ko jo nahi pata, wo saaf bata deta hai. Is niyam ki wajah se hamein features chhodne pade hain, aur ise hum sabse kam modna chahte hain.">Where the software does not know something, it says so. That rule has cost us features, and it is the one we are least willing to bend.</p></li>
+<li><strong data-h="Kadwi baat bhi likhi jaati hai.">The uncomfortable half gets written down.</strong><p data-h="Jahan sabut hamare khilaaf ho, wo deck se hatta nahi, deck mein jaata hai.">Where the evidence argues against us, it goes into the deck rather than out of it.</p></li></ul>
+</div>
+<div class="in" id="contact"><h2 data-h="Humein email kijiye">Contact us</h2><a href="mailto:founder@teatalz.com">founder@teatalz.com</a></div></section>
+</main>
+<footer><div class="in"><p><b>Teatalz- House Of Rume Private Limited</b><br>Hyderabad, Telangana. CIN U63120TS2025PTC206945<br><span data-h="Startup India (DPIIT) se maanyata">Recognised under Startup India (DPIIT)</span></p>
+<nav aria-label="Site"><a href="/about.html">About</a><a href="/founder.html">Founder</a><a href="/blog.html">Blog</a><a href="/contact.html">Contact</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/refund.html">Refunds</a><a href="https://www.instagram.com/teatalz_house_of_rume/" rel="me noopener">Instagram</a><a href="https://www.linkedin.com/in/teatalz-house-of-rume-82268b39b/" rel="me noopener">LinkedIn</a><a href="https://x.com/teatalz" rel="me noopener">X</a><a href="https://www.facebook.com/profile.php?id=61584650184132" rel="me noopener">Facebook</a><a href="https://www.youtube.com/channel/UCvwJaJeFaK909XM6QLLtclA" rel="me noopener">YouTube</a><a href="https://codeupvik.com" rel="noopener">Built by CodeUpVik</a></nav></div></footer>
+<script src="assets/home/cup.js"></script><script src="assets/home/home.js"></script></body></html>
