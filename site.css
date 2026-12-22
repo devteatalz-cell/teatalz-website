@@ -1,0 +1,27 @@
+/* Same width and height as Anek Latin, so nothing moves when it arrives. */
+@font-face{font-family:"AF";src:local("Arial"),local("Roboto"),local("Helvetica Neue");size-adjust:93.6%;ascent-override:96.2%;descent-override:21.4%;line-gap-override:0%}
+@font-face{font-family:"AF";font-weight:600 800;src:local("Arial Bold"),local("Arial-BoldMT"),local("Roboto Bold"),local("Helvetica Neue Bold");size-adjust:90.3%;ascent-override:99.7%;descent-override:22.1%;line-gap-override:0%}
+@font-face{font-family:"AN";font-weight:400 800;src:local("Arial Bold"),local("Arial-BoldMT"),local("Roboto Bold"),local("Helvetica Neue Bold");size-adjust:75.3%;ascent-override:119.5%;descent-override:26.6%;line-gap-override:0%}
+/* Every page except the home page. The names of the variables are the old ones, because blog posts and prerender.mjs use them inside their own <style>. */
+:root{--day:#fff4ea;--ink:#34122b;--ink-2:#5c3a4e;--ink-3:#75506a;--brand:#9b2f66;--gold:#e0a03a;--border:#34122b2e;--border-glow:#9b2f66;--glass:#ffffff99;--pad:clamp(20px,4.6vw,76px)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-padding-top:24px}
+body{margin:0;background:var(--day);color:var(--ink);font:400 clamp(18px,1.25vw,20px)/1.55 "Anek Latin","AF",system-ui,sans-serif;overflow-x:hidden}
+img{max-width:100%;height:auto}a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.26em}a:hover{text-decoration-thickness:2px}:focus-visible{outline:3px solid var(--brand);outline-offset:4px;border-radius:6px}
+header{display:flex;align-items:center;flex-wrap:wrap;gap:6px 30px;padding:16px var(--pad);font-size:17px}.brand{display:flex;align-items:center;gap:11px;font-weight:650;font-size:23px;letter-spacing:-.02em;text-decoration:none;margin-right:auto}.brand img{width:46px;border-radius:9px}
+header nav{display:flex;flex-wrap:wrap;gap:2px clamp(16px,2vw,30px)}header nav a{text-decoration:none;padding:8px 0}header nav a:hover,header nav a[aria-current]{text-decoration:underline;text-underline-offset:.35em}
+.doc{max-width:calc(43rem + 2*var(--pad));margin:0 auto;padding:clamp(26px,4vw,64px) var(--pad) clamp(70px,8vw,130px)}
+.doc h1,.doc h2,.doc h3{font-family:inherit;text-wrap:balance;letter-spacing:-.022em}.doc h1{font-family:"Anek Latin","AN",sans-serif;font-size:clamp(40px,5.4vw,84px);font-stretch:86%;font-weight:600;line-height:.98;margin:.35em 0 .3em}.doc h2{font-size:clamp(25px,2.2vw,34px);font-weight:620;line-height:1.12;margin:1.9em 0 .5em}.doc h3{font-size:1.16em;font-weight:650;line-height:1.25;margin:1.6em 0 .3em}
+.doc p,.doc li{text-wrap:pretty}.doc p{margin:0 0 1em}.doc ul,.doc ol{margin:0 0 1em;padding-left:1.2em}.doc li{margin:.55em 0}.doc .updated{color:var(--ink-2);font-size:1.12em;margin-bottom:1.8em}.doc .back{font-size:16.5px;color:var(--ink-2)}
+.doc .callout{margin:1.8em 0;padding:clamp(22px,3vw,36px);background:var(--ink);color:#f8ecf3;border-radius:24px}.doc .callout a{color:#f2b957}
+.btn{display:inline-block;border:0;border-radius:99px;background:var(--gold);color:#2a0f16;font-weight:650;text-decoration:none;padding:.72em 1.5em .62em;transition:background .2s}.btn:hover{background:#f2b957}
+.doc .blog-card h3{font-family:inherit;margin:0 0 6px;font-size:1.14em}.doc .blog-card p{font-size:.95em}.doc .blog-card .dt{font-size:16px}.doc .blog-card .cov{background:var(--ink)}
+.doc .post-body p,.doc .post-body li,.doc .post-body ul,.doc .post-body ol{color:var(--ink);line-height:1.65}.doc .post-body h2,.doc .post-body h3{font-family:inherit}.doc .post-body p{overflow-x:clip}.doc .post-cover{box-shadow:none}.doc .post-meta,.doc .crumbs{font-size:16px}
+.doc .share-bar a,.doc .share-bar button,.doc .share-bar .lbl{font-size:16px;color:var(--ink)}.doc .share-bar a:hover,.doc .share-bar button:hover{background:#fff;color:var(--ink)}.doc .crumbs a:hover,.doc .nearby a:hover{color:var(--brand)}
+footer{padding:0 var(--pad) 46px;font-size:16.5px}footer .in{max-width:1360px;margin:auto;display:flex;justify-content:space-between;gap:26px 40px;flex-wrap:wrap;border-top:1px solid var(--border);padding-top:30px}footer p{margin:0}footer nav{display:flex;align-items:baseline;gap:4px 26px;flex-wrap:wrap;max-width:44em}footer nav a{padding:4px 0}
+@media(max-width:700px){header{padding:12px var(--pad)}.brand{font-size:20px;gap:8px;width:100%}.brand img{width:38px;height:32px}header nav{gap:2px 17px}header nav a[href="/#rules"]{display:none}footer .in{display:block}footer nav{margin-top:22px}}
+
+#posts{min-height:100vh}
+/* the header is added by partials.js: keep its room so the page does not jump */
+body:not(:has(>header)){padding-top:74px}@media(max-width:700px){body:not(:has(>header)){padding-top:104px}}
+@media(max-width:374px){header{font-size:16px}header nav{gap:2px 12px}}
+.mail{margin:.6em 0 1.4em}.mail a{font-size:clamp(26px,4.4vw,64px);line-height:1.1;font-stretch:86%;font-weight:600;letter-spacing:-.025em;text-decoration-thickness:.05em;text-underline-offset:.16em;overflow-wrap:anywhere}
