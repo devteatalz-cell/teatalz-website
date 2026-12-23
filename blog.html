@@ -64,7 +64,7 @@
                  '<div class="bd"><h3>'+esc(p.title)+'</h3><p>'+esc(p.excerpt||"")+'</p><div class="dt">'+esc(dt)+'</div></div></a>';
         }).join("");
       })
-      .catch(function(){ document.getElementById("posts").innerHTML='<p style="color:#ff9db0">Couldn\'t load posts. Please refresh.</p>'; });
+      .catch(function(){ /* the posts are already in the page's own HTML, so leave them */ });
   </script>
 </body>
 </html>
